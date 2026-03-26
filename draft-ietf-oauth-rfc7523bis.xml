@@ -62,10 +62,10 @@
 
     <abstract>
       <t>
-	This specification updates the requirements for audience values
-	in OAuth 2.0 Client Assertion Authentication and Assertion-based Authorization Grants
-	to address a security vulnerability identified in the previous
-	requirements for those audience values in multiple OAuth 2.0 specifications.
+	This specification updates RFC 7521, RFC 7522, RFC 7523, and
+	RFC 9126 to address a security vulnerability identified in the
+	previous requirements for audience values in OAuth 2.0 Client
+	Assertion Authentication and Assertion-based Authorization Grants.
       </t>
     </abstract>
   </front>
@@ -75,8 +75,7 @@
       <t>
 	Multiple OAuth 2.0 specifications use tokens (also known as "assertions")
 	that are sent to authorization servers.
-	These tokens contain an audience value or values intended to
-	identify the recipients that the token is intended for.
+	These tokens contain audience value(s) that identify the intended recipient(s).
 	When the token is a JSON Web Token (JWT) <xref target="JWT"/>,
 	the audience value(s) are contained in the
 	<spanx style="verb">aud</spanx> (audience) claim.
@@ -180,8 +179,6 @@
 	  <t>
 	    SAML Bearer Assertions
 	    MUST NOT be used for client authentication for any new applications.
-	    (The authors are not actually aware of any applications
-	    using this feature of <xref target="RFC7522"/>.)
 	    Should any applications already be doing this in the manner
 	    described in Section 2.2 of <xref target="RFC7522"/>,
 	    it is left to the discretion of their implementers and deployers
@@ -555,7 +552,7 @@
               <t>
                 Person &amp; email address to contact for further information:
                 <vspace/>
-                Michael B. Jones, michael_b_jones@hotmail.com
+                IETF OAuth Working Group &lt;oauth@ietf.org&gt;
               </t>
               <t>
                 Intended usage: COMMON
